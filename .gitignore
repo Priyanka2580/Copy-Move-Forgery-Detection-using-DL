@@ -1,0 +1,5 @@
+CoMoFoD_small_v2/
+outputs/segformer_summary_results.csv
+outputs/three_way_comparison.csv
+outputs/unet_v2_summary_results.csv
+outputs/*.pth
